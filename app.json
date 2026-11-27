@@ -1,0 +1,33 @@
+{
+  "id": "rethinkdb",
+  "recipe": "rethinkdb-v1",
+  "version": "2.4.4.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-rethinkdb#readme",
+  "official": "https://rethinkdb.com/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "RethinkDB",
+      "auth": "RethinkDB contributors",
+      "descript": "Store JSON documents and subscribe to changes from a ReQL client.",
+      "important": "Connect the ReQL driver to TCP port 19287. The setup guide shows where to find the generated administrator password.",
+      "release_note": "Initial TOS package based on RethinkDB 2.4.4."
+    },
+    "zh-cn": {
+      "name": "RethinkDB",
+      "auth": "RethinkDB 贡献者",
+      "descript": "使用 ReQL 客户端存储 JSON 文档并订阅数据变更。",
+      "important": "使用 ReQL 驱动连接 TCP 19287 端口，初始管理员密码见使用说明。",
+      "release_note": "基于 RethinkDB 2.4.4 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "RethinkDB",
+      "auth": "RethinkDB 貢獻者",
+      "descript": "使用 ReQL 用戶端儲存 JSON 文件並訂閱資料變更。",
+      "important": "使用 ReQL 驅動程式連接 TCP 19287 連接埠，初始管理員密碼請參閱使用說明。",
+      "release_note": "以 RethinkDB 2.4.4 為基礎的首個 TOS 版本。"
+    }
+  }
+}
